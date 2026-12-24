@@ -1,22 +1,17 @@
-Dolly Skin.dz — حزمة ملفات المنتجات
+DOLLY SKIN.DZ — PRODUCT FILES
 
-المحتويات:
-- products.json: بيانات المنتجات التسعة.
-- products.js: إظهار المنتجات والصور.
-- products.css: تنسيق بطاقات المنتجات.
-- products-html-snippet.txt: ما يجب إضافته إلى products.html.
+This folder contains the 9 product records and their matching image files.
 
-لإظهار الصور فعليًا:
-أنشئي مجلد images في جذر مستودع GitHub، ثم ارفعي الصور الأصلية داخله بهذه الأسماء:
-skinoren.jpg
-azeane.jpg
-embryolisse.jpg
-caudalie-vinoperfect.jpg
-anua-gua-sha.jpg
-madeca-cream.jpg
-axis-y-eye-serum.jpg
-celimax-retinal.jpg
-dalba-spray.jpg
+UPLOAD THE CONTENTS OF THIS FOLDER TO THE ROOT OF YOUR GitHub repository, keeping this structure:
+- products.json
+- products.js
+- products.css
+- products-html-snippet.txt
+- images/ (9 product photos)
 
-الأسعار حاليًا 0 وسيظهر "السعر عند الطلب".
-زر الطلب تجريبي ويعرض اسم المنتج فقط؛ لم يتم ربطه بواتساب.
+Then open products-html-snippet.txt and follow its two steps in products.html.
+The product prices are set to 0 because no prices were supplied; the page will show “Prix sur demande”.
+
+To activate WhatsApp ordering, open products.js and replace the empty whatsappNumber value with your business number in international format, digits only (no + or spaces).
+
+The image files are the product pictures supplied in this conversation, matched to the 9 products.

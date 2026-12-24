@@ -1,10 +1,14 @@
-.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:20px 0}
-.product-card{overflow:hidden;border:1px solid #eee6e8;border-radius:16px;background:#fff;box-shadow:0 5px 18px rgba(50,25,35,.06)}
-.product-image{display:block;width:100%;height:240px;object-fit:contain;padding:14px;background:#fff}
-.product-info{padding:16px;text-align:center}
-.product-brand{margin:0 0 6px;color:#9b7180;font-size:.9rem}
-.product-card h3{margin:0 0 10px;font-size:1.05rem}
-.product-description{min-height:58px;color:#666;line-height:1.6;font-size:.9rem}
-.product-price{font-weight:700;margin:12px 0}
-.product-order{border:0;border-radius:999px;padding:10px 22px;background:#a86f82;color:white;cursor:pointer}
-.product-order:hover{background:#89576a}
+* { box-sizing: border-box; }
+.products-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; width: 100%; }
+.product-card { overflow: hidden; background: #fff; border: 1px solid #e9e1dc; border-radius: 14px; }
+.product-image-wrap { width: 100%; aspect-ratio: 1 / 1; background: #f7f4f1; display: flex; align-items: center; justify-content: center; }
+.product-image { display: block; width: 100%; height: 100%; object-fit: contain; }
+.product-info { padding: 16px; color: #493d3a; }
+.product-brand { margin: 0 0 7px; color: #9b8179; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+.product-info h3 { margin: 0 0 9px; font-size: 1.05rem; line-height: 1.4; }
+.product-description { min-height: 48px; color: #756965; font-size: .9rem; line-height: 1.5; }
+.product-price { font-weight: 600; margin: 12px 0; }
+.product-order { border: 0; border-radius: 4px; padding: 11px 16px; width: 100%; background: #493d3a; color: white; cursor: pointer; font: inherit; }
+.product-order:hover { background: #6a5650; }
+@media (max-width: 760px) { .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; } .product-info { padding: 11px; } .product-info h3 { font-size: .93rem; } .product-description { font-size: .82rem; } }
+@media (max-width: 360px) { .products-grid { grid-template-columns: 1fr; } }

@@ -4,7 +4,7 @@
     "name": "Skinoren 20% Cream",
     "brand": "Skinoren",
     "category": "Acne Care",
-    "description": "كريم بحمض الأزيليك للمساعدة على علاج حب الشباب وتحسين مظهر البشرة وآثارها.",
+    "description": "كريم بحمض الأزيليك بتركيز 20%.",
     "image": "images/skinoren.jpg",
     "price": 0
   },
@@ -13,7 +13,7 @@
     "name": "Azéane 15%",
     "brand": "ACM",
     "category": "Face Care",
-    "description": "كريم بحمض الأزيليك للمساعدة على تحسين مظهر التصبغات والاحمرار والعيوب.",
+    "description": "كريم بحمض الأزيليك بتركيز 15% للعناية بالبقع والعيوب والاحمرار.",
     "image": "images/azeane.jpg",
     "price": 0
   },
@@ -22,7 +22,7 @@
     "name": "Lait-Crème Concentré",
     "brand": "Embryolisse",
     "category": "Moisturizers",
-    "description": "كريم مرطب متعدد الاستعمالات للعناية بالبشرة.",
+    "description": "كريم مرطب متعدد الاستعمالات.",
     "image": "images/embryolisse.jpg",
     "price": 0
   },
@@ -31,7 +31,7 @@
     "name": "Vinoperfect Brightening Dark Spot Serum",
     "brand": "Caudalie",
     "category": "Serums",
-    "description": "سيروم للعناية بالبقع الداكنة وتوحيد مظهر لون البشرة وإشراقها.",
+    "description": "سيروم للعناية بمظهر البقع الداكنة وإشراقة البشرة.",
     "image": "images/caudalie-vinoperfect.jpg",
     "price": 0
   },
@@ -39,8 +39,8 @@
     "id": 5,
     "name": "Collagen Retinol Gua Sha Cream",
     "brand": "Anua",
-    "category": "Anti-Aging",
-    "description": "كريم للعناية بالترطيب ومظهر مرونة البشرة، مع أداة تدليك مدمجة.",
+    "category": "Face Care",
+    "description": "كريم كولاجين وريتينول مع أداة تدليك غوا شا مدمجة.",
     "image": "images/anua-gua-sha.jpg",
     "price": 0
   },
@@ -49,7 +49,7 @@
     "name": "Madeca Cream Time Reverse",
     "brand": "Centellian24",
     "category": "Face Care",
-    "description": "كريم للعناية بالبشرة وترطيبها وتحسين مظهرها.",
+    "description": "كريم للعناية بالبشرة.",
     "image": "images/madeca-cream.jpg",
     "price": 0
   },
@@ -58,7 +58,7 @@
     "name": "Vegan Collagen Eye Serum",
     "brand": "AXIS-Y",
     "category": "Eye Care",
-    "description": "سيروم لمنطقة العين يحتوي على الكولاجين وحمض الهيالورونيك والببتيدات.",
+    "description": "سيروم مخصص لمنطقة محيط العين.",
     "image": "images/axis-y-eye-serum.jpg",
     "price": 0
   },
@@ -76,7 +76,7 @@
     "name": "First Spray Serum",
     "brand": "d'Alba",
     "category": "Face Care",
-    "description": "سيروم بخاخ ثنائي الطبقة للمساعدة على ترطيب البشرة ومنحها مظهرًا مشرقًا.",
+    "description": "سيروم بخاخ ثنائي الطبقة لترطيب البشرة ومنحها مظهراً مشرقاً.",
     "image": "images/dalba-spray.jpg",
     "price": 0
   }

@@ -1,8 +1,8 @@
-أضيفي هذا داخل products.html في المكان الذي تريدين ظهور المنتجات فيه:
-
+1) Inside products.html, where you want the product cards to appear, add:
 <div id="products-grid" class="products-grid"></div>
 
-ثم اربطي الملفات قبل إغلاق body:
-
+2) Before the closing </body> tag, add:
 <link rel="stylesheet" href="products.css">
-<script src="products.js"></script>
+<script src="products.js" defer></script>
+
+Keep products.html, products.css, products.js, products.json, and the images folder at the same level in the repository.
