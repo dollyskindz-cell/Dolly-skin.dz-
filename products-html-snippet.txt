@@ -1,0 +1,8 @@
+أضيفي هذا داخل products.html في المكان الذي تريدين ظهور المنتجات فيه:
+
+<div id="products-grid" class="products-grid"></div>
+
+ثم اربطي الملفات قبل إغلاق body:
+
+<link rel="stylesheet" href="products.css">
+<script src="products.js"></script>

@@ -1,167 +1,83 @@
 [
   {
-    "id": "demo-anua-toner",
-    "name": "Heartleaf 77% Soothing Toner",
+    "id": 1,
+    "name": "Skinoren 20% Cream",
+    "brand": "Skinoren",
+    "category": "Acne Care",
+    "description": "كريم بحمض الأزيليك للمساعدة على علاج حب الشباب وتحسين مظهر البشرة وآثارها.",
+    "image": "images/skinoren.jpg",
+    "price": 0
+  },
+  {
+    "id": 2,
+    "name": "Azéane 15%",
+    "brand": "ACM",
+    "category": "Face Care",
+    "description": "كريم بحمض الأزيليك للمساعدة على تحسين مظهر التصبغات والاحمرار والعيوب.",
+    "image": "images/azeane.jpg",
+    "price": 0
+  },
+  {
+    "id": 3,
+    "name": "Lait-Crème Concentré",
+    "brand": "Embryolisse",
+    "category": "Moisturizers",
+    "description": "كريم مرطب متعدد الاستعمالات للعناية بالبشرة.",
+    "image": "images/embryolisse.jpg",
+    "price": 0
+  },
+  {
+    "id": 4,
+    "name": "Vinoperfect Brightening Dark Spot Serum",
+    "brand": "Caudalie",
+    "category": "Serums",
+    "description": "سيروم للعناية بالبقع الداكنة وتوحيد مظهر لون البشرة وإشراقها.",
+    "image": "images/caudalie-vinoperfect.jpg",
+    "price": 0
+  },
+  {
+    "id": 5,
+    "name": "Collagen Retinol Gua Sha Cream",
     "brand": "Anua",
-    "category": "skin",
-    "origin": "korean",
-    "type": "sensitive",
-    "price": 4200,
-    "available": true,
-    "new": true,
-    "popular": true,
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
-    "description": {
-      "fr": "Exemple de fiche produit pour un toner visage. Vérifiez les informations exactes sur l'emballage du produit commercialisé.",
-      "en": "Demo product listing for a facial toner. Check the exact information on the packaging of the item you sell.",
-      "ar": "بطاقة تجريبية لتونر الوجه. يرجى التحقق من المعلومات الدقيقة على عبوة المنتج الذي ستبيعينه."
-    },
-    "ingredients": {
-      "fr": "À compléter à partir de la liste INCI officielle du produit.",
-      "en": "To be completed from the product's official INCI list.",
-      "ar": "تُضاف اعتمادًا على قائمة المكونات الرسمية INCI."
-    },
-    "usage": {
-      "fr": "À compléter selon les instructions officielles du fabricant.",
-      "en": "To be completed according to the manufacturer's official directions.",
-      "ar": "تُضاف وفق تعليمات الشركة المصنّعة الرسمية."
-    },
-    "skinType": {
-      "fr": "Sensible (à confirmer selon l'étiquette)",
-      "en": "Sensitive (confirm on label)",
-      "ar": "حساسة (يُرجى التأكد من الملصق)"
-    }
+    "category": "Anti-Aging",
+    "description": "كريم للعناية بالترطيب ومظهر مرونة البشرة، مع أداة تدليك مدمجة.",
+    "image": "images/anua-gua-sha.jpg",
+    "price": 0
   },
   {
-    "id": "demo-lrp-serum",
-    "name": "Hyalu B5 Serum",
-    "brand": "La Roche-Posay",
-    "category": "skin",
-    "origin": "european",
-    "type": "all",
-    "price": 6800,
-    "available": true,
-    "new": true,
-    "popular": false,
-    "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=900&q=85",
-    "description": {
-      "fr": "Exemple de sérum visage. Le texte final doit être vérifié et adapté à la référence exacte proposée.",
-      "en": "Demo facial serum listing. Final copy must be checked against the exact product reference offered.",
-      "ar": "مثال لسيروم الوجه. يجب مراجعة الوصف النهائي وفق المرجع الدقيق للمنتج المعروض."
-    },
-    "ingredients": {
-      "fr": "Consulter la liste INCI sur l'emballage officiel.",
-      "en": "Refer to the INCI list on the official packaging.",
-      "ar": "راجعي قائمة INCI على العبوة الرسمية."
-    },
-    "usage": {
-      "fr": "Suivre les indications figurant sur l'emballage.",
-      "en": "Follow the directions on the packaging.",
-      "ar": "اتبعي الإرشادات الموجودة على العبوة."
-    },
-    "skinType": {
-      "fr": "Tous types (à confirmer)",
-      "en": "All skin types (to confirm)",
-      "ar": "جميع الأنواع (يُرجى التأكد)"
-    }
+    "id": 6,
+    "name": "Madeca Cream Time Reverse",
+    "brand": "Centellian24",
+    "category": "Face Care",
+    "description": "كريم للعناية بالبشرة وترطيبها وتحسين مظهرها.",
+    "image": "images/madeca-cream.jpg",
+    "price": 0
   },
   {
-    "id": "demo-dr-althea",
-    "name": "345 Relief Cream",
-    "brand": "Dr. Althea",
-    "category": "skin",
-    "origin": "korean",
-    "type": "sensitive",
-    "price": 4900,
-    "available": true,
-    "new": false,
-    "popular": true,
-    "image": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?auto=format&fit=crop&w=900&q=85",
-    "description": {
-      "fr": "Exemple de présentation d'une crème visage. Confirmez la composition et les indications à partir de l'emballage de votre stock.",
-      "en": "Demo presentation of a facial cream. Confirm composition and directions using the packaging of your stock.",
-      "ar": "مثال لعرض كريم الوجه. تحققي من التركيبة وطريقة الاستعمال اعتمادًا على عبوة مخزونك."
-    },
-    "ingredients": {
-      "fr": "Ajouter la liste INCI exacte de votre produit.",
-      "en": "Add the exact INCI list of your product.",
-      "ar": "أضيفي قائمة INCI الدقيقة لمنتجك."
-    },
-    "usage": {
-      "fr": "Ajouter le mode d'emploi officiel.",
-      "en": "Add the official directions for use.",
-      "ar": "أضيفي طريقة الاستعمال الرسمية."
-    },
-    "skinType": {
-      "fr": "À confirmer sur l'étiquette",
-      "en": "Confirm on label",
-      "ar": "يُرجى التأكد من الملصق"
-    }
+    "id": 7,
+    "name": "Vegan Collagen Eye Serum",
+    "brand": "AXIS-Y",
+    "category": "Eye Care",
+    "description": "سيروم لمنطقة العين يحتوي على الكولاجين وحمض الهيالورونيك والببتيدات.",
+    "image": "images/axis-y-eye-serum.jpg",
+    "price": 0
   },
   {
-    "id": "demo-elseve-mask",
-    "name": "Dream Long Hair Mask",
-    "brand": "Elseve",
-    "category": "hair",
-    "origin": "european",
-    "type": "dry",
-    "price": 2300,
-    "available": true,
-    "new": true,
-    "popular": false,
-    "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=900&q=85",
-    "description": {
-      "fr": "Exemple de masque capillaire. Vérifiez la version exacte et les informations présentes sur le pot.",
-      "en": "Demo hair mask listing. Check the exact version and information printed on the jar.",
-      "ar": "مثال لقناع الشعر. تحققي من الإصدار الدقيق والمعلومات الموجودة على العبوة."
-    },
-    "ingredients": {
-      "fr": "À recopier depuis l'étiquette du produit.",
-      "en": "Copy from the product label.",
-      "ar": "تُنقل من ملصق المنتج."
-    },
-    "usage": {
-      "fr": "Suivre le mode d'emploi du fabricant.",
-      "en": "Follow the manufacturer's directions.",
-      "ar": "اتبعي طريقة استعمال الشركة المصنّعة."
-    },
-    "hairType": {
-      "fr": "Cheveux secs (à confirmer)",
-      "en": "Dry hair (confirm)",
-      "ar": "الشعر الجاف (يُرجى التأكد)"
-    }
+    "id": 8,
+    "name": "Retinal Shot Tightening Booster",
+    "brand": "Celimax",
+    "category": "Serums",
+    "description": "سيروم ريتينال للعناية بملمس البشرة ومظهر الخطوط الدقيقة.",
+    "image": "images/celimax-retinal.jpg",
+    "price": 0
   },
   {
-    "id": "demo-dove-body",
-    "name": "Deeply Nourishing Body Lotion",
-    "brand": "Dove",
-    "category": "body",
-    "origin": "european",
-    "type": "dry",
-    "price": 1800,
-    "available": true,
-    "new": false,
-    "popular": true,
-    "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=85",
-    "description": {
-      "fr": "Exemple de lotion corps. Les informations commerciales doivent correspondre à la référence vendue.",
-      "en": "Demo body lotion listing. Product information must match the exact item for sale.",
-      "ar": "مثال لكريم ترطيب الجسم. يجب أن تطابق المعلومات المنتج الفعلي المعروض للبيع."
-    },
-    "ingredients": {
-      "fr": "Voir la liste INCI sur l'emballage.",
-      "en": "See the INCI list on the packaging.",
-      "ar": "راجعي قائمة INCI على العبوة."
-    },
-    "usage": {
-      "fr": "Utiliser selon les instructions figurant sur le produit.",
-      "en": "Use according to the instructions on the product.",
-      "ar": "يُستعمل وفق التعليمات الموجودة على المنتج."
-    },
-    "skinType": {
-      "fr": "À confirmer sur l'étiquette",
-      "en": "Confirm on label",
-      "ar": "يُرجى التأكد من الملصق"
-    }
+    "id": 9,
+    "name": "First Spray Serum",
+    "brand": "d'Alba",
+    "category": "Face Care",
+    "description": "سيروم بخاخ ثنائي الطبقة للمساعدة على ترطيب البشرة ومنحها مظهرًا مشرقًا.",
+    "image": "images/dalba-spray.jpg",
+    "price": 0
   }
 ]

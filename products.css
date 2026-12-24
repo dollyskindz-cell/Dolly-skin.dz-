@@ -1,0 +1,10 @@
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:20px 0}
+.product-card{overflow:hidden;border:1px solid #eee6e8;border-radius:16px;background:#fff;box-shadow:0 5px 18px rgba(50,25,35,.06)}
+.product-image{display:block;width:100%;height:240px;object-fit:contain;padding:14px;background:#fff}
+.product-info{padding:16px;text-align:center}
+.product-brand{margin:0 0 6px;color:#9b7180;font-size:.9rem}
+.product-card h3{margin:0 0 10px;font-size:1.05rem}
+.product-description{min-height:58px;color:#666;line-height:1.6;font-size:.9rem}
+.product-price{font-weight:700;margin:12px 0}
+.product-order{border:0;border-radius:999px;padding:10px 22px;background:#a86f82;color:white;cursor:pointer}
+.product-order:hover{background:#89576a}
